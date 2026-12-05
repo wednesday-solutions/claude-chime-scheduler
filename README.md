@@ -1,4 +1,4 @@
-![LinkedIn & X Social Scheduler](icon.png)
+![LinkedIn & X Social Scheduler](.claude-plugin/icon.png)
 
 # LinkedIn & X Social Scheduler | Free Social Media Scheduler for Claude
 

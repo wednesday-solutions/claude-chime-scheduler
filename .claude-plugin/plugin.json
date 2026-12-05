@@ -11,7 +11,7 @@
   "homepage": "https://schedule.getchime.co/?utm_source=claude_plugin&utm_medium=directory&utm_campaign=scheduler_listings",
   "repository": "https://github.com/wednesday-solutions/claude-chime-scheduler",
   "license": "SEE LICENSE IN LICENSE",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://schedule.getchime.co/help",
   "supportUrl": "https://schedule.getchime.co/help",
   "privacyPolicyUrl": "https://schedule.getchime.co/privacy",
