@@ -1,6 +1,6 @@
-![LinkedIn & X Social Scheduler](.claude-plugin/icon.png)
+![Chime Scheduler](.claude-plugin/icon.png)
 
-# LinkedIn & X Social Scheduler | Free Social Media Scheduler for Claude
+# Chime: LinkedIn & X Social Scheduler | Free Social Media Scheduler for Claude
 
 **The free social media scheduler that lives in Claude.** Write a post with Claude, say when it
 should go out in your own words ("Tuesday at 9am", "tomorrow morning"), and Chime publishes it on

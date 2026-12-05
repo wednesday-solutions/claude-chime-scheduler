@@ -1,7 +1,7 @@
 {
-  "name": "linkedin-x-social-scheduler",
-  "displayName": "LinkedIn & X Social Scheduler | Free Social Media Scheduler",
-  "version": "3.0.0",
+  "name": "chime-social-scheduler",
+  "displayName": "Chime: LinkedIn & X Social Scheduler | Free Social Media Scheduler",
+  "version": "3.0.1",
   "description": "Schedule LinkedIn posts and X posts from Claude. A LinkedIn & X scheduler and free social media scheduler for LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon, WordPress, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy. Schedule social media posts for your personal brand, or for the accounts you manage as a social media agency or content team: threads, polls, images, video, Shorts, offers and events, plus a calendar of your posts. Free forever except X (5 cents a post).",
   "author": {
     "name": "Wednesday Solutions",
