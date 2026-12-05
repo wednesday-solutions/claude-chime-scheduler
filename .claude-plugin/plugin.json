@@ -1,0 +1,43 @@
+{
+  "name": "linkedin-x-social-scheduler",
+  "displayName": "LinkedIn & X Social Scheduler | Free Social Media Scheduler",
+  "version": "3.0.0",
+  "description": "Schedule LinkedIn posts and X posts from Claude. A LinkedIn & X scheduler and free social media scheduler for LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon, WordPress, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy. Schedule social media posts for your personal brand, or for the accounts you manage as a social media agency or content team: threads, polls, images, video, Shorts, offers and events, plus a calendar of your posts. Free forever except X (5 cents a post).",
+  "author": {
+    "name": "Wednesday Solutions",
+    "email": "support@getchime.co",
+    "url": "https://www.wednesday.is"
+  },
+  "homepage": "https://schedule.getchime.co/?utm_source=claude_plugin&utm_medium=directory&utm_campaign=scheduler_listings",
+  "repository": "https://github.com/wednesday-solutions/claude-chime-scheduler",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "linkedin scheduler",
+    "linkedin post scheduler",
+    "schedule linkedin posts",
+    "x scheduler",
+    "twitter scheduler",
+    "schedule tweets",
+    "social media scheduler",
+    "schedule social media posts",
+    "content scheduler",
+    "post scheduler",
+    "schedule posts",
+    "content calendar",
+    "social media calendar",
+    "personal branding",
+    "social media agency",
+    "youtube scheduler",
+    "bluesky scheduler",
+    "mastodon scheduler",
+    "google business profile posts",
+    "free social media scheduler"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "chime-scheduler": {
+      "type": "http",
+      "url": "https://schedule.getchime.co/mcp"
+    }
+  }
+}
