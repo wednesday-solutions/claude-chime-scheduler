@@ -1,3 +1,5 @@
+![LinkedIn & X Social Scheduler](icon.png)
+
 # LinkedIn & X Social Scheduler | Free Social Media Scheduler for Claude
 
 **The free social media scheduler that lives in Claude.** Write a post with Claude, say when it
