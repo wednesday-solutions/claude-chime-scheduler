@@ -5,8 +5,8 @@ description: Schedule, publish, list, edit or cancel social media posts on the u
 
 # Chime Scheduler
 
-Every tool named below comes from Chime Scheduler's hosted MCP server, `https://schedule.getchime.co/mcp`,
-which this plugin adds as `chime-scheduler`. Posts go only to the signed-in user's own profiles
+Every tool named below comes from Chime Scheduler's hosted server, which this plugin adds as
+`chime-scheduler`. Posts go only to the signed-in user's own profiles
 and channels, never to anyone else's account.
 
 If the tools are missing or a call says the user is not signed in, tell the user to connect the
