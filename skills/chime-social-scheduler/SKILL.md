@@ -1,13 +1,13 @@
 ---
 name: chime-social-scheduler
-description: Schedule, publish, list, edit or cancel social media posts on the user's own profiles and channels with Chime Scheduler (LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon and more). Use when the user asks to post or schedule something on a social network for a time ("Tuesday at 9", "tomorrow morning"), see what is scheduled, move or change a post, cancel one, delete a live LinkedIn post, or add images or a video to a post.
+description: Schedule, publish, list, edit or cancel social media posts on the user's own profiles, Pages and channels with Chime Scheduler (LinkedIn, X, Instagram, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon and more). Use when the user asks to post or schedule something on a social network for a time ("Tuesday at 9", "tomorrow morning"), see what is scheduled, move or change a post, cancel one, delete a live post, or add images or a video to a post, Reel, Story or carousel.
 ---
 
 # Chime Scheduler
 
 Every tool named below comes from Chime Scheduler's hosted server, which this plugin adds as
-`chime-scheduler`. Posts go only to the signed-in user's own profiles
-and channels, never to anyone else's account.
+`chime-scheduler`. Posts go only to the signed-in user's own profiles,
+Pages and channels, never to anyone else's account.
 
 If the tools are missing or a call says the user is not signed in, tell the user to connect the
 `chime-scheduler` server and sign in. Do not try to sign in for them.
@@ -18,6 +18,12 @@ If the tools are missing or a call says the user is not signed in, tell the user
 - To add a network, call `connect_channel` with the one the user names and show the reply with its
   link. When the user says they are done, call `get_status` and show its reply.
 - With more than one network connected, ask where a post should go unless the user said.
+- Chime Scheduler works with 18 networks: LinkedIn, X, Instagram, Facebook, Threads, YouTube,
+  Pinterest, Google Business Profile, Bluesky, Mastodon, Nostr, Lemmy, WordPress, DEV Community,
+  Hashnode, Slack, Discord and Telegram. TikTok is not available.
+- LinkedIn means personal profiles (no company pages), Facebook means Pages (no personal profiles or
+  groups), Instagram means professional accounts (Business or Creator), and Pinterest means business
+  accounts.
 
 ## Times
 
@@ -41,8 +47,9 @@ If the tools are missing or a call says the user is not signed in, tell the user
 ## Changing and cancelling
 
 - `edit_post` changes the text, time or media of a post that has not gone out. Repeat the new time.
-- `cancel_post` cancels a scheduled or held post. On a post already live on LinkedIn it deletes it
-  from LinkedIn, which can't be undone, so confirm first, showing the post's text and when it went out.
+- `cancel_post` cancels a scheduled or held post. On a post that is already live it deletes it from
+  the network where the network allows it, which can't be undone, so confirm first, showing the
+  post's text and when it went out.
 - Held or failed posts never go out on their own. Ask the user, then `post_now`, `edit_post` with a
   new time, or `cancel_post`.
 - If a login has expired, give the user that network's reconnect link from `get_status`.
@@ -54,6 +61,10 @@ If the tools are missing or a call says the user is not signed in, tell the user
 3. Pass `media: ["last"]` to `schedule_post` or `edit_post`.
 
 You can't see the user's files. Refer to them by count ("2 photos"), and never invent files or links.
+
+Instagram and Pinterest posts need a photo or video, and so do Reels, Stories and YouTube videos.
+If the user asks for one without media, get the upload link first. On Instagram, Reels and Stories
+need the account linked to a Facebook Page; photos and carousels do not.
 
 ## Plain words
 
