@@ -38,5 +38,6 @@
       "type": "http",
       "url": "https://schedule.getchime.co/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://schedule.getchime.co/privacy"
 }
