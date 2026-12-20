@@ -1,8 +1,8 @@
 {
   "name": "linkedin-x-social-scheduler",
   "displayName": "Chime: LinkedIn & X Social Scheduler | Free Social Media Scheduler",
-  "version": "3.0.3",
-  "description": "Schedule LinkedIn posts and X posts from Claude. A LinkedIn & X scheduler and free social media scheduler for LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon, WordPress, DEV Community, Slack, Discord, Telegram, Nostr and Lemmy. Schedule social media posts for your personal brand, or for the accounts you manage as a social media agency or content team: threads, polls, images, video, Shorts, offers and events, plus a calendar of your posts. Free forever except X (5 cents a post).",
+  "version": "3.0.4",
+  "description": "Schedule LinkedIn posts and X posts from Claude, plus Instagram, Facebook and Threads. A LinkedIn & X scheduler and free social media scheduler for 18 networks: LinkedIn, X, Instagram, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, Nostr, Lemmy, WordPress, DEV Community, Hashnode, Slack, Discord and Telegram. Schedule social media posts for your personal brand, or for the accounts you manage as a social media agency or content team: Reels, Stories, carousels, threads, polls, images, video, Shorts, Pins, offers and events, plus a calendar of your posts. Free forever except X (5 cents a post, 75 cents with a link).",
   "author": {
     "name": "Wednesday Solutions"
   },
@@ -17,19 +17,19 @@
     "x scheduler",
     "twitter scheduler",
     "schedule tweets",
+    "instagram scheduler",
+    "schedule instagram posts",
+    "schedule facebook posts",
+    "threads scheduler",
     "social media scheduler",
     "schedule social media posts",
-    "content scheduler",
-    "post scheduler",
-    "schedule posts",
+    "social media planner",
     "content calendar",
     "social media calendar",
     "personal branding",
     "social media agency",
     "youtube scheduler",
     "bluesky scheduler",
-    "mastodon scheduler",
-    "google business profile posts",
     "free social media scheduler"
   ],
   "skills": "./skills/",
@@ -38,5 +38,6 @@
       "type": "http",
       "url": "https://schedule.getchime.co/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://schedule.getchime.co/privacy"
 }

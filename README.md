@@ -4,7 +4,7 @@
 
 **The free social media scheduler that lives in Claude.** Write a post with Claude, say when it
 should go out in your own words ("Tuesday at 9am", "tomorrow morning"), and Chime publishes it on
-LinkedIn, X, YouTube and 10 more networks. The exact time in your time zone is echoed back, so you
+LinkedIn, X, Instagram, Facebook, Threads, YouTube and 12 more networks. The exact time in your time zone is echoed back, so you
 catch a mistake before anything goes live.
 
 **Free forever** on every network except X, with no channel limit and no monthly post cap.
@@ -14,18 +14,17 @@ X posts cost 5¢ each (75¢ with a link) because X charges for its API. No month
 
 What you pay each month for 1 user and 5 channels, billed monthly.
 
-| | Chime | Buffer | Hootsuite | Sprout Social | Later | Metricool | Typefully |
-|---|---|---|---|---|---|---|---|
-| Monthly price, 5 channels | **Free** | $30 | $149 | $99 | $25 | $25 | $20 |
-| Schedule from Claude | **Yes** | Yes | Yes | No | No | Yes | Yes |
-| Calendar of your posts | **Free** | Yes | Yes | Yes | Yes | Yes | Yes |
-| Per-post stats | **Free** | Yes | Yes | Yes | Yes | Yes | Yes |
-| Slack, Discord, Telegram | **Yes** | No | No | No | No | No | No |
-| WordPress, Dev.to | **Yes** | No | No | No | No | No | No |
-| Mastodon, Nostr, Lemmy | **Yes** | Mastodon | No | No | No | No | Mastodon |
+| | Chime | Buffer | Sprout Social | Later | Metricool | Typefully |
+|---|---|---|---|---|---|---|
+| Monthly price, 5 channels | **Free** | $30 | $99 | $25 | $25 | $20 |
+| Schedule from Claude | **Yes** | Yes | No | No | Yes | Yes |
+| Calendar of your posts | **Free** | Yes | Yes | Yes | Yes | Yes |
+| Per-post stats | **Free** | Yes | Yes | Yes | Yes | Yes |
+| Slack, Discord, Telegram | **Yes** | No | No | No | No | No |
+| WordPress, DEV Community | **Yes** | No | No | No | No | No |
+| Mastodon, Nostr, Lemmy | **Yes** | Mastodon | No | No | No | Mastodon |
 
-List prices from each vendor's pricing page, checked 20 Nov 2026. Hootsuite and Sprout Social have
-no free plan.
+List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social has no free plan.
 
 ## Every network, every format
 
@@ -43,11 +42,39 @@ no free plan.
 - Choose who can reply: everyone, people you follow, or people you mention
 - Connect more than one X account (X's rules keep the same post off two accounts)
 
+**Instagram** (professional accounts: Business or Creator)
+- Photos with a caption of up to 2,200 characters
+- Carousels of 2 to 20 photos and videos
+- Reels with a cover, music from Instagram's library, or as a trial Reel
+- Stories: one photo, or a 3 to 60 second video
+- Keep hashtags or a link out of the caption with a first comment
+- Tag up to 20 people and invite up to 3 collaborators
+- Reels and Stories need the account linked to a Facebook Page; photos and carousels don't
+
+**Facebook Pages**
+- Text, links and up to 10 photos in one post, or a video
+- Reels (upright video, 3 to 90 seconds) and Stories
+- Add your link as the first comment
+- Change the text of a live post or Reel caption
+- Pages only: personal profiles and groups are not supported
+
+**Threads**
+- Posts up to 500 characters with up to 5 links; longer posts go out as a chain of replies
+- Up to 20 photos and videos mixed in one post
+- Polls with 2 to 4 options on a text post
+- A topic tag or a place, and who can reply
+
 **YouTube**
 - Upload a video; upright or square video under 3 minutes becomes a Short
 - A title of up to 100 characters and the time it goes public
 - Public, unlisted or private, audience and the altered-content label
 - Views, likes and comments on each video
+
+**Pinterest** (business accounts)
+- Image Pins with a title, a description of up to 800 characters and alt text
+- Carousels of 2 to 5 pictures, and video Pins with a cover
+- On the board you choose, with a section if you like
+- The first link in your text becomes the Pin's link
 
 **Google Business Profile**
 - Updates up to 1,500 characters with a photo
@@ -75,10 +102,15 @@ no free plan.
 - Up to 10 categories and 20 tags
 - Publish at a set time or land it as a draft; edit a live post or move it to the Trash
 
-**Dev.to**
+**DEV Community**
 - Markdown articles with title, description, up to 4 tags and a series
 - Cross-post with a canonical link so the original keeps its ranking
 - Edit a live article; views, reactions and comments on each article
+
+**Hashnode** (Pro blogs)
+- Markdown articles with a title, subtitle and cover image
+- Up to 5 tags, and a link to the original if you cross-post
+- Publish at a set time or save to your Hashnode drafts
 
 **Slack and Discord**
 - Post to channels at a set time, with up to 10 images; Markdown becomes Slack formatting
@@ -96,10 +128,14 @@ no free plan.
 - Lemmy text, link and image posts to any community on any server
 - Delete when you ask (Claude checks with you first)
 
+**Not supported yet:** LinkedIn company pages, LinkedIn first comments and PDF carousels, personal
+Instagram accounts and TikTok. Live X, Instagram, Threads, Nostr and Pinterest posts can't be edited.
+
 ## One account, every network
 
 Connect as many networks as you like, and several accounts on each: two LinkedIn profiles, a few
-X handles, every Google Business location, any Slack or Discord channel. Schedule one post to all
+X handles, several Facebook Pages and Instagram accounts, every Google Business location, any Slack
+or Discord channel. Schedule one post to all
 of them in a single message, and Claude asks where it should go when it isn't clear.
 
 ## Your posts: a free web app
@@ -119,6 +155,8 @@ Everything you schedule in Claude is also on **Your posts** at schedule.getchime
 - "Schedule this for Tuesday at 9am on LinkedIn and X"
 - "Plan my posts for next week: one a day at 8:30"
 - "Turn this into a thread on X and Bluesky"
+- "Post this Reel to Instagram and Facebook on Friday at 6pm"
+- "Make these 5 photos an Instagram carousel for Sunday morning"
 - "Upload a video and post it to YouTube as a Short on Friday"
 - "What do I have scheduled this week?"
 - "Move my Monday post to Wednesday afternoon"
@@ -126,9 +164,9 @@ Everything you schedule in Claude is also on **Your posts** at schedule.getchime
 
 ## Who it is for
 
-Founders, consultants, creators, personal branding coaches and social media agencies who already
-write with Claude and want posts to go out without copying them into another tool. Post to your
-profiles, channels, communities and business locations, and connect several accounts on the same
+Founders, consultants, creators, marketers, personal branding coaches, local businesses and social
+media agencies who already write with Claude and want posts to go out without copying them into another tool. Post to your
+profiles, Pages, channels, communities and business locations, and connect several accounts on the same
 network: Claude asks which one each post goes to.
 
 ## How it works
