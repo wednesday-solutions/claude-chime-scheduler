@@ -1,10 +1,10 @@
 ![Chime Scheduler](.claude-plugin/icon.png)
 
-# Chime: LinkedIn & X Social Scheduler | Free Social Media Scheduler for Claude
+# Chime AI Scheduler: Free Social Media Scheduler for LinkedIn & X in Claude
 
 **The free social media scheduler that lives in Claude.** Write a post with Claude, say when it
-should go out in your own words ("Tuesday at 9am", "tomorrow morning"), and Chime publishes it on
-LinkedIn, X, Instagram, Facebook, Threads, YouTube and 12 more networks. The exact time in your time zone is echoed back, so you
+should go out in your own words ("Tuesday at 9am", "tomorrow morning"), and Chime AI Scheduler publishes it on
+LinkedIn, X, Instagram, Facebook, Threads, YouTube and 12 more networks. Write once and post to all your social media at once. The exact time in your time zone is echoed back, so you
 catch a mistake before anything goes live.
 
 **Free forever** on every network except X, with no channel limit and no monthly post cap.
@@ -21,8 +21,8 @@ What you pay each month for 1 user and 5 channels, billed monthly.
 | Calendar of your posts | **Free** | Yes | Yes | Yes | Yes | Yes |
 | Per-post stats | **Free** | Yes | Yes | Yes | Yes | Yes |
 | Slack, Discord, Telegram | **Yes** | No | No | No | No | No |
-| WordPress, DEV Community | **Yes** | No | No | No | No | No |
-| Mastodon, Nostr, Lemmy | **Yes** | Mastodon | No | No | No | Mastodon |
+| WordPress, Ghost, DEV Community | **Yes** | No | No | No | No | No |
+| Mastodon, Nostr | **Yes** | Mastodon | No | No | No | Mastodon |
 
 List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social has no free plan.
 
@@ -102,6 +102,12 @@ List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social 
 - Up to 10 categories and 20 tags
 - Publish at a set time or land it as a draft; edit a live post or move it to the Trash
 
+**Ghost** (Ghost(Pro) Publisher and up, or self-hosted)
+- Articles with a title, excerpt, feature image and tags
+- Publish at a set time, on your blog, as a newsletter to your members, or both
+- Or send it to Ghost unpublished for a last look
+- Members, emails and open rates in the chat
+
 **DEV Community**
 - Markdown articles with title, description, up to 4 tags and a series
 - Cross-post with a canonical link so the original keeps its ranking
@@ -123,9 +129,8 @@ List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social 
 - Polls with 2 to 10 options, silent posts, and several messages in a row
 - Edit the text or caption of a live post
 
-**Nostr and Lemmy**
-- Nostr notes up to 10,000 characters, images, threads, signed by your own signer app
-- Lemmy text, link and image posts to any community on any server
+**Nostr**
+- Notes up to 10,000 characters, images and threads, signed by your own signer app
 - Delete when you ask (Claude checks with you first)
 
 **Not supported yet:** LinkedIn company pages, LinkedIn first comments and PDF carousels, personal
