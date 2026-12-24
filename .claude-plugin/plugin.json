@@ -1,7 +1,7 @@
 {
   "name": "linkedin-x-social-scheduler",
-  "displayName": "Chime AI Scheduler: Free Social Media Scheduler for LinkedIn & X",
-  "version": "3.0.5",
+  "displayName": "Chime: LinkedIn & X Social Scheduler | Free Social Media Scheduler",
+  "version": "3.0.6",
   "description": "Post to all your social media at once from Claude. Chime AI Scheduler is a free social media scheduler for 18 networks: LinkedIn, X (Twitter), Instagram, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, Nostr, WordPress, Ghost, DEV Community, Hashnode, Slack, Discord and Telegram. Write once and cross-post, or schedule social media posts for your personal brand or the accounts you manage as an agency: Reels, Stories, carousels, threads, polls, images, video, Shorts, Pins, articles and newsletters, plus a content calendar of your posts and your YouTube, Pinterest and Ghost numbers in the chat. Free except X (5 cents a post, 75 cents with a link). Also works in ChatGPT or any MCP app.",
   "author": {
     "name": "Wednesday Solutions"
