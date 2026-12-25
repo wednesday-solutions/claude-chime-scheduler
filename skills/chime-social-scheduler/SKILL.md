@@ -1,6 +1,6 @@
 ---
 name: chime-social-scheduler
-description: Schedule, publish, list, edit or cancel social media posts on the user's own profiles, Pages and channels with Chime Scheduler (LinkedIn, X, Instagram, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, Ghost and more). Use when the user wants to post to all their social media at once, or when the user asks to post or schedule something on a social network for a time ("Tuesday at 9", "tomorrow morning"), see what is scheduled, move or change a post, cancel one, delete a live post, or add images or a video to a post, Reel, Story or carousel.
+description: Schedule, publish, list, edit or cancel social media posts on the user's own profiles, Pages and channels with Chime Scheduler (LinkedIn, X, Instagram, TikTok, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, Ghost and more). Use when the user wants to post to all their social media at once, or when the user asks to post or schedule something on a social network for a time ("Tuesday at 9", "tomorrow morning"), see what is scheduled, move or change a post, cancel one, delete a live post, or add images or a video to a post, Reel, Story or carousel.
 ---
 
 # Chime Scheduler
@@ -18,9 +18,9 @@ If the tools are missing or a call says the user is not signed in, tell the user
 - To add a network, call `connect_channel` with the one the user names and show the reply with its
   link. When the user says they are done, call `get_status` and show its reply.
 - With more than one network connected, ask where a post should go unless the user said.
-- Chime Scheduler works with LinkedIn, X, Instagram, Facebook, Threads, YouTube, Pinterest,
+- Chime Scheduler works with LinkedIn, X, Instagram, TikTok, Facebook, Threads, YouTube, Pinterest,
   Google Business Profile, Bluesky, Mastodon, Nostr, WordPress, Ghost, DEV Community, Hashnode,
-  Slack, Discord and Telegram. TikTok is not available.
+  Slack, Discord and Telegram.
 - LinkedIn means personal profiles (no company pages), Facebook means Pages (no personal profiles or
   groups), Instagram means professional accounts (Business or Creator), and Pinterest means business
   accounts.
@@ -62,7 +62,7 @@ If the tools are missing or a call says the user is not signed in, tell the user
 
 You can't see the user's files. Refer to them by count ("2 photos"), and never invent files or links.
 
-Instagram and Pinterest posts need a photo or video, and so do Reels, Stories and YouTube videos.
+Instagram, TikTok and Pinterest posts need a photo or video, and so do Reels, Stories and YouTube videos.
 If the user asks for one without media, get the upload link first. On Instagram, Reels and Stories
 need the account linked to a Facebook Page; photos and carousels do not.
 

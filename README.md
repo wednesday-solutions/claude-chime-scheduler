@@ -4,7 +4,7 @@
 
 **The free social media scheduler that lives in Claude.** Write a post with Claude, say when it
 should go out in your own words ("Tuesday at 9am", "tomorrow morning"), and Chime AI Scheduler publishes it on
-LinkedIn, X, Instagram, Facebook, Threads, YouTube and 12 more networks. Write once and post to all your social media at once. The exact time in your time zone is echoed back, so you
+LinkedIn, X, Instagram, TikTok, Facebook, Threads, YouTube and 12 more networks. Write once and post to all your social media at once. The exact time in your time zone is echoed back, so you
 catch a mistake before anything goes live.
 
 **Free forever** on every network except X, with no channel limit and no monthly post cap.
@@ -50,6 +50,13 @@ List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social 
 - Keep hashtags or a link out of the caption with a first comment
 - Tag up to 20 people and invite up to 3 collaborators
 - Reels and Stories need the account linked to a Facebook Page; photos and carousels don't
+
+**TikTok**
+- Videos with a caption of up to 2,200 characters
+- Photo posts of 1 to 35 pictures, and who can see them
+- Turn comments, duets and stitches on or off, and add the brand or AI label
+- Or send it to your TikTok inbox and finish it in the app
+- Your TikTok numbers in the chat
 
 **Facebook Pages**
 - Text, links and up to 10 photos in one post, or a video
@@ -133,8 +140,9 @@ List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social 
 - Notes up to 10,000 characters, images and threads, signed by your own signer app
 - Delete when you ask (Claude checks with you first)
 
-**Not supported yet:** LinkedIn company pages, LinkedIn first comments and PDF carousels, personal
-Instagram accounts and TikTok. Live X, Instagram, Threads, Nostr and Pinterest posts can't be edited.
+**Not supported yet:** LinkedIn company pages, LinkedIn first comments and PDF carousels, and personal
+Instagram accounts. Live X, Instagram, TikTok, Threads, Nostr and Pinterest posts can't be edited, and
+a live TikTok post is deleted in the TikTok app.
 
 ## One account, every network
 
@@ -161,6 +169,7 @@ Everything you schedule in Claude is also on **Your posts** at schedule.getchime
 - "Plan my posts for next week: one a day at 8:30"
 - "Turn this into a thread on X and Bluesky"
 - "Post this Reel to Instagram and Facebook on Friday at 6pm"
+- "Post this video to TikTok on Friday at 6pm"
 - "Make these 5 photos an Instagram carousel for Sunday morning"
 - "Upload a video and post it to YouTube as a Short on Friday"
 - "What do I have scheduled this week?"
