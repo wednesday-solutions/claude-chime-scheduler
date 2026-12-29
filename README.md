@@ -141,8 +141,16 @@ List prices from each vendor's pricing page, checked 20 Nov 2026. Sprout Social 
 - Delete when you ask (Claude checks with you first)
 
 **Not supported yet:** LinkedIn company pages, LinkedIn first comments and PDF carousels, and personal
-Instagram accounts. Live X, Instagram, TikTok, Threads, Nostr and Pinterest posts can't be edited, and
+Instagram accounts. Live X, Instagram, TikTok, Threads, Bluesky, Nostr and Pinterest posts can't be edited, and
 a live TikTok post is deleted in the TikTok app.
+
+## Comments, reviews and numbers in the chat
+
+- **Comments** on TikTok, YouTube, Bluesky and Mastodon: see who is waiting for a reply and answer them
+- **Google reviews:** read them by stars and post your public reply once you have agreed the words
+- **Ghost comments:** read and hide them here, and answer them in Ghost
+- **Numbers** for YouTube, TikTok, Pinterest, Google Business Profile, Bluesky, Mastodon and Ghost
+  over 7, 30 or 90 days, with your top posts
 
 ## One account, every network
 
@@ -155,11 +163,14 @@ of them in a single message, and Claude asks where it should go when it isn't cl
 
 Everything you schedule in Claude is also on **Your posts** at schedule.getchime.co:
 
-- **Calendar:** see your week or your month at a glance
+- **Write a post** for one network or several, and see how it will look before it goes out
+- **Calendar:** see your week or your month at a glance, with the pictures of each post
+- **Instagram grid:** see your profile as it will look, and swap posts around
+- **Comments and reviews:** answer them on the web too
 - **Lists:** scheduled, drafts, posted, and anything that needs attention
 - **Filter by channel** to see one network at a time
 - **Preview** each post the way the network will show it, threads included
-- **Reschedule, retry or cancel** from the web, on desktop or phone (edit the text by asking Claude)
+- **Reschedule, retry or cancel** from the web, on desktop or phone
 - **Stats** on each published post: views, likes, comments and more, where the network shares them
 - **Upload page** for images and video: drop files in from your computer or phone, then tell Claude to use them
 
@@ -175,6 +186,8 @@ Everything you schedule in Claude is also on **Your posts** at schedule.getchime
 - "What do I have scheduled this week?"
 - "Move my Monday post to Wednesday afternoon"
 - "How many views did Sunday's video get?"
+- "Which TikTok comments still need a reply?"
+- "Show me my new Google reviews"
 
 ## Who it is for
 
@@ -192,7 +205,8 @@ your own profiles and channels.
 
 ## Your data
 
-Chime only sees what you ask Claude to post. The post text, its time and any files you upload go to
+Chime sees what you ask Claude to post, and the comments, mentions and reviews on your own channels, only
+to show them to you and help you answer. It never reads your feed. The post text, its time and any files you upload go to
 Chime Scheduler's server, which publishes them to the networks you chose at that time. Chime keeps
 your sign-ins to those networks so it can post for you, and never reads your chats or your Claude
 memory. Remove a network at any time from your Account page, or ask for all your data to be deleted.
@@ -204,6 +218,8 @@ Details are in the privacy policy below.
   connector settings, then start a new chat.
 - **A post is held:** a network login expired or the network refused the post. Ask Claude "what
   needs attention?" and it gives you the reason and a reconnect link. Held posts never go out on their own.
+- **A TikTok post is late:** TikTok allows about 15 posts a day from apps. When that is reached, the post waits
+  up to a day for room.
 - **Wrong time:** every reply repeats the exact local time. Say "move it to 10am" to fix it, or
   "set my time zone to London".
 - **Still stuck:** email support@getchime.co, or open the help page linked under Support below
